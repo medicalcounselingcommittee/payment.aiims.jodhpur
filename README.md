@@ -1,1 +1,1 @@
-# payment.aiims.rishikesh
+# payment.aiims.jodhpur
